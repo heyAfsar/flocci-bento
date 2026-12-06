@@ -1,0 +1,27 @@
+# Flocci Bento
+
+> Make the launch look as good as the product.
+
+Flocci Bento (https://bento.flocci.in) is a visual bento-grid and portfolio canvas builder for makers and product teams, part of the Flocci Technologies ecosystem (https://flocci.in).
+
+## Canonical Links
+- Live App: https://bento.flocci.in
+- Documentation Site: https://heyafsar.github.io/flocci-bento/
+- Flocci Ecosystem: https://flocci.in
+- Account & Plans: https://account.flocci.in/plans
+- Flocci Graph Search: https://search.flocci.in
+
+## Core Capabilities
+- Responsive Bento Grid Canvas with 12x12 nested micro-grid inside panels
+- 6 starter templates (Keynote, Product Showcase, Minimal Grid, Dashboard, Magazine, Pitch Deck) plus reusable template publishing
+- 3D SVG device mockups (laptop, monitor, phone, tablet, browser) with tilt, perspective, scale, and shadow controls
+- Interactive vector charts (pie, donut, bar, line, area) with inline data editing
+- Inline rich text widgets with Google Fonts and media pipeline with cropping, filters, and thumbnailing
+- Guest-to-cloud migration: start building without signing up, migrate local canvas and media on sign-in
+- 100 full-state version snapshots and 20 named drafts per project with optimistic conflict protection
+- Role-based project sharing (owner, editor, viewer) and tokenized public share links (view, comment, edit)
+- Client-side export to PNG, JPEG, PDF, and SVG
+- Flocci Intelligence assistance for copy rewriting, placeholder copy fill, deterministic layout patches, and image generation
+
+## Pricing
+- Free to use with a Flocci Account (https://account.flocci.in/plans).

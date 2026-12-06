@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flocci Bento - Bento-Grid Launch Visuals, Device Mockups &amp; Portfolios</title>
+  <meta name="description" content="Flocci Bento is a visual bento-grid and portfolio canvas builder for product launches. Build responsive grid layouts with 3D device mockups, live charts, 100-version history, and team sharing.">
+  <link rel="canonical" href="https://heyafsar.github.io/flocci-bento/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#faf9f6">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flocci Technologies">
+  <meta property="og:title" content="Flocci Bento - Make the launch look as good as the product">
+  <meta property="og:description" content="Build crisp bento-grid launch visuals, portfolios, 3D device mockups, and interactive charts with 100-version history, named drafts, and team sharing.">
+  <meta property="og:url" content="https://heyafsar.github.io/flocci-bento/">
+  <meta property="og:image" content="https://heyafsar.github.io/flocci-bento/cover.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flocci Bento - Make the launch look as good as the product">
+  <meta name="twitter:description" content="Interactive bento-grid canvas builder with 3D device mockups, vector charts, AI layout assistance, and PNG/JPEG/PDF/SVG export.">
+  <meta name="twitter:image" content="https://heyafsar.github.io/flocci-bento/cover.png">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Flocci Technologies",
+        "url": "https://flocci.in",
+        "sameAs": ["https://github.com/heyAfsar"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Flocci Bento",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "url": "https://bento.flocci.in",
+        "description": "Visual bento-grid and portfolio canvas builder with 3D SVG device mockups, interactive vector charts, 100-version history, named drafts, team sharing, and PNG/JPEG/PDF/SVG export.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://account.flocci.in/plans"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Flocci Technologies",
+          "url": "https://flocci.in"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I start using Flocci Bento without creating an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can open bento.flocci.in and build your bento grid immediately as a guest. When you sign in with your Flocci Account, your local canvas and embedded images migrate into your cloud workspace in one click."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What export formats does Flocci Bento support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Flocci Bento exports finished canvases directly from the editor as PNG, JPEG, PDF, and SVG files."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does version history work in Flocci Bento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each project stores up to 100 full-state version snapshots and up to 20 named drafts with one-click restore and optimistic conflict protection for collaborators."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-muted: #f3f1ec;
+      --ink: #171717;
+      --ink-muted: #525252;
+      --border: #e5e2da;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(250, 249, 246, 0.92);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; font-size: 1.05rem; color: var(--ink); letter-spacing: -0.01em; }
+    .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; font-size: 0.92rem; }
+    .btn {
+      display: inline-block;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-primary {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+    .btn-primary:hover { text-decoration: none; opacity: 0.92; }
+    .hero { padding: 48px 0 32px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin: 0 0 14px;
+    }
+    .lead {
+      font-size: 1.15rem;
+      color: var(--ink-muted);
+      max-width: 720px;
+      margin: 0 0 24px;
+    }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+    .media-frame {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--surface);
+      box-shadow: 0 10px 30px rgba(23, 23, 23, 0.05);
+    }
+    .media-frame img { display: block; width: 100%; height: auto; }
+    section { padding: 42px 0; border-top: 1px solid var(--border); }
+    h2 {
+      font-size: 1.6rem;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+    }
+    h3 { font-size: 1.1rem; margin: 0 0 8px; }
+    p { margin: 0 0 14px; color: var(--ink-muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .card p:last-child { margin-bottom: 0; }
+    .story-step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 12px;
+    }
+    .story-time {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      font-size: 0.93rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: var(--surface-muted); font-weight: 600; }
+    tr:last-child td { border-bottom: none; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 48px;
+      color: var(--ink-muted);
+      font-size: 0.9rem;
+    }
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="https://bento.flocci.in">Flocci Bento</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#storyboard">Storyboard</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#ecosystem">Flocci Ecosystem</a>
+        <a href="#compare">Comparison</a>
+        <a href="https://account.flocci.in/plans">Plans</a>
+        <a class="btn btn-primary" href="https://bento.flocci.in">Open App</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" style="border-top: none;">
+      <span class="eyebrow">Flocci Design Labs</span>
+      <h1>Make the launch look as good as the product.</h1>
+      <p class="lead">
+        Flocci Bento is a visual bento-grid and portfolio canvas builder for makers and product teams. Compose responsive bento layouts with 3D device mockups, interactive vector charts, rich text, 100-version history, and team sharing.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://bento.flocci.in">Launch Flocci Bento</a>
+        <a class="btn" href="https://account.flocci.in/plans">View Plans (Free to Start)</a>
+        <a class="btn" href="https://flocci.in">Explore Flocci Ecosystem</a>
+      </div>
+      <div class="media-frame">
+        <img src="cover.png" alt="Flocci Bento cover preview showing responsive bento grid panels">
+      </div>
+    </section>
+
+    <section id="storyboard">
+      <h2>A Day Inside Flocci Bento</h2>
+      <p>
+        Shipping a great product and then scrambling to build launch visuals in a heavy general-purpose design suite is a universal bottleneck. Here is how launch day runs inside Flocci Bento.
+      </p>
+      <div class="story-step">
+        <div class="story-time">9:00 AM - Start on the grid, not a blank artboard</div>
+        <p>Open <strong>bento.flocci.in</strong> and pick the Product Showcase template. No signup wall blocks you: drag, resize, and snap panels immediately in your browser.</p>
+      </div>
+      <div class="story-step">
+        <div class="story-time">9:08 AM - Drop in 3D device mockups and live charts</div>
+        <p>Add an SVG laptop mockup with custom tilt and perspective sliders, then insert an interactive donut chart with live data points inside the adjacent panel.</p>
+      </div>
+      <div class="story-step">
+        <div class="story-time">9:18 AM - Tighten copy with Flocci Intelligence</div>
+        <p>Rewrite card headlines and apply deterministic AI layout suggestions without breaking the rest of your grid.</p>
+      </div>
+      <div class="story-step">
+        <div class="story-time">9:25 AM - Migrate to the cloud, share, and export</div>
+        <p>Sign in with your Flocci Account to migrate your local canvas in one click, save a named draft, invite teammates as editors or viewers, and export crisp PNG, JPEG, PDF, or SVG assets.</p>
+      </div>
+    </section>
+
+    <section id="capabilities">
+      <h2>Customer-Facing Capabilities</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Responsive Bento Grid &amp; 12x12 Micro-Grid</h3>
+          <p>Drag, resize, and snap panels across customizable columns, row heights, and gaps, with a nested 12x12 layout inside every card.</p>
+        </div>
+        <div class="card">
+          <h3>3D SVG Device Mockups &amp; Charts</h3>
+          <p>Drop in laptops, monitors, phones, tablets, and browser frames with 3D tilt, perspective, and shadow controls, alongside pie, donut, bar, line, and area charts.</p>
+        </div>
+        <div class="card">
+          <h3>Rich Text &amp; Media Pipeline</h3>
+          <p>Style inline typography with Google Fonts, crop and filter images, import external URLs, and rely on automatic thumbnailing and deduplication.</p>
+        </div>
+        <div class="card">
+          <h3>Guest-to-Cloud Migration</h3>
+          <p>Start building as a guest immediately. Sign in with your Flocci Account anytime to migrate your local layout and embedded media cleanly to the cloud.</p>
+        </div>
+        <div class="card">
+          <h3>100-Version History &amp; 20 Named Drafts</h3>
+          <p>Restore any of up to 100 full-state snapshots, keep 20 named milestone drafts, and collaborate safely with optimistic conflict protection.</p>
+        </div>
+        <div class="card">
+          <h3>Role-Based Sharing &amp; Export</h3>
+          <p>Invite members as owner, editor, or viewer, publish tokenized share links (view, comment, or edit), and export PNG, JPEG, PDF, or SVG directly from the canvas.</p>
+        </div>
+      </div>
+      <div class="media-frame" style="margin-top: 24px;">
+        <img src="hero.png" alt="Flocci Bento interactive canvas showcase">
+      </div>
+    </section>
+
+    <section id="ecosystem">
+      <h2>Flocci Bento in the Flocci Ecosystem</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Sibling Products</h3>
+          <p>Pairs with <a href="https://projects.flocci.in">Flocci Projects</a> for launch checklists, <a href="https://library.flocci.in">Flocci Library</a> for product specs, <a href="https://infinity.flocci.in">Flocci Infinity</a> for freeform brainstorming, <a href="https://draw.flocci.in">Flocci Draw</a> for illustrations, and <a href="https://pulse.flocci.in">Flocci Pulse</a> for launch feedback.</p>
+        </div>
+        <div class="card">
+          <h3>Flocci Graph &amp; Graph Search</h3>
+          <p>Account sessions connect to the Flocci Graph, and workspaces record structured project audit events (such as project creation, patch saves, role updates, and version restores) ready for <a href="https://search.flocci.in">Flocci Graph Search</a>.</p>
+        </div>
+        <div class="card">
+          <h3>Flocci Intelligence</h3>
+          <p>Powers in-canvas copy rewriting, placeholder copy fill, deterministic layout suggestions, and custom image generation without leaving your grid.</p>
+        </div>
+        <div class="card">
+          <h3>Unified Flocci Account &amp; Plans</h3>
+          <p>One Flocci Account signs you into Bento and every sibling app. Bento is free to use; explore all plans at <a href="https://account.flocci.in/plans">account.flocci.in/plans</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare">
+      <h2>How Flocci Bento Compares</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>Flocci Bento</th>
+            <th>Canva</th>
+            <th>Pitch</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Canvas Model</strong></td>
+            <td>Responsive bento grid + 12x12 nested micro-grid</td>
+            <td>Freeform poster &amp; slide templates</td>
+            <td>Slide-by-slide presentation deck</td>
+          </tr>
+          <tr>
+            <td><strong>3D Device Mockups</strong></td>
+            <td>Built-in SVG devices with tilt &amp; perspective</td>
+            <td>Static frames or external plugins</td>
+            <td>Manual image framing</td>
+          </tr>
+          <tr>
+            <td><strong>Guest-to-Cloud Flow</strong></td>
+            <td>Build as guest, migrate to cloud on sign-in</td>
+            <td>Login wall before saving/exporting</td>
+            <td>Login wall required</td>
+          </tr>
+          <tr>
+            <td><strong>Version Control</strong></td>
+            <td>100 snapshots + 20 named drafts + conflict guard</td>
+            <td>Basic history on paid plans</td>
+            <td>Slide history</td>
+          </tr>
+          <tr>
+            <td><strong>Pricing</strong></td>
+            <td>Free with Flocci Account</td>
+            <td>Freemium with Pro lock-ins</td>
+            <td>Per-seat team pricing</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>Powered by <a href="https://flocci.in">Flocci Technologies</a></span>
+      <span>
+        <a href="https://bento.flocci.in">App</a> ·
+        <a href="https://account.flocci.in/plans">Plans</a> ·
+        <a href="https://search.flocci.in">Graph Search</a> ·
+        <a href="https://github.com/heyAfsar/flocci-bento">GitHub</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
